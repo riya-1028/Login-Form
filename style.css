@@ -1,0 +1,1759 @@
+/*==========================
+ GOOGLE FONT
+===========================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==========================
+ RESET
+===========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:#140826;
+    position:relative;
+}
+
+/*==========================
+ ANIMATED BACKGROUND
+===========================*/
+
+body::before{
+
+content:"";
+
+position:absolute;
+
+width:700px;
+height:700px;
+
+background:#7a2cff;
+
+border-radius:50%;
+
+left:-250px;
+top:-250px;
+
+filter:blur(140px);
+
+opacity:.55;
+
+animation:blob1 10s infinite alternate;
+
+}
+
+body::after{
+
+content:"";
+
+position:absolute;
+
+width:650px;
+height:650px;
+
+background:#00d2ff;
+
+border-radius:50%;
+
+right:-220px;
+bottom:-220px;
+
+filter:blur(140px);
+
+opacity:.45;
+
+animation:blob2 10s infinite alternate;
+
+}
+
+@keyframes blob1{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+100%{
+
+transform:translate(80px,60px);
+
+}
+
+}
+
+@keyframes blob2{
+
+0%{
+
+transform:translate(0,0);
+
+}
+
+100%{
+
+transform:translate(-70px,-60px);
+
+}
+
+}
+
+/*==========================
+ MAIN CONTAINER
+===========================*/
+
+.container{
+
+width:1200px;
+
+max-width:95%;
+
+height:700px;
+
+display:flex;
+
+overflow:hidden;
+
+border-radius:32px;
+
+background:rgba(255,255,255,.05);
+
+backdrop-filter:blur(30px);
+
+border:1px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+0 30px 80px rgba(0,0,0,.45);
+
+position:relative;
+
+}
+
+/*==========================
+ GLOW BORDER
+===========================*/
+
+.container::before{
+
+content:"";
+
+position:absolute;
+
+inset:-2px;
+
+border-radius:34px;
+
+background:linear-gradient(
+45deg,
+#6d5cff,
+#00d4ff,
+#ff00c8,
+#6d5cff
+);
+
+background-size:300%;
+
+z-index:-1;
+
+filter:blur(8px);
+
+animation:borderMove 8s linear infinite;
+
+}
+
+@keyframes borderMove{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+/*==========================
+ LEFT PANEL
+===========================*/
+
+.left{
+
+width:50%;
+
+padding:70px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(
+180deg,
+#1b0c38,
+#24124b,
+#30166a
+);
+
+}
+
+.content{
+
+width:100%;
+
+max-width:450px;
+
+}
+
+.content h1{
+
+font-size:58px;
+
+font-weight:700;
+
+line-height:1.1;
+
+color:#fff;
+
+margin-bottom:18px;
+
+}
+
+.content h1 span{
+
+color:#73e6ff;
+
+}
+
+.content p{
+
+font-size:17px;
+
+line-height:1.8;
+
+color:#d8d8ff;
+
+margin-bottom:45px;
+
+}
+
+.content img{
+
+width:100%;
+
+max-width:420px;
+
+display:block;
+
+margin:auto;
+
+animation:floatImage 5s ease-in-out infinite;
+
+}
+
+@keyframes floatImage{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.secure{
+
+margin-top:35px;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+color:#fff;
+
+font-size:15px;
+
+}
+
+.secure i{
+
+font-size:22px;
+
+color:#00ffd0;
+
+}/*==========================
+ RIGHT PANEL
+===========================*/
+
+.right{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+    position:relative;
+}
+
+/*==========================
+ THEME BUTTON
+===========================*/
+
+.top{
+    position:absolute;
+    top:30px;
+    right:30px;
+}
+
+#theme{
+    width:48px;
+    height:48px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    color:#fff;
+    font-size:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.12);
+    transition:.4s;
+}
+
+#theme:hover{
+    background:#7d5cff;
+    transform:rotate(180deg);
+}
+
+/*==========================
+ LOGIN CARD
+===========================*/
+
+.login{
+
+    width:100%;
+    max-width:470px;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    background:rgba(18,18,40,.55);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.45);
+
+    position:relative;
+
+    overflow:hidden;
+
+    animation:cardFloat 5s ease-in-out infinite;
+
+}
+
+@keyframes cardFloat{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/*==========================
+ GLASS SHINE
+===========================*/
+
+.login::before{
+
+content:"";
+
+position:absolute;
+
+top:-180%;
+
+left:-40%;
+
+width:120px;
+
+height:380%;
+
+background:rgba(255,255,255,.18);
+
+transform:rotate(25deg);
+
+animation:shine 7s linear infinite;
+
+}
+
+@keyframes shine{
+
+0%{
+left:-50%;
+}
+
+100%{
+left:160%;
+}
+
+}
+
+/*==========================
+ HEADING
+===========================*/
+
+.login h2{
+
+font-size:38px;
+
+font-weight:700;
+
+color:#fff;
+
+margin-bottom:10px;
+
+}
+
+.login p{
+
+font-size:15px;
+
+color:#d7d7ff;
+
+line-height:1.7;
+
+margin-bottom:35px;
+
+}
+
+/*==========================
+ INPUT BOX
+===========================*/
+
+.inputBox{
+
+position:relative;
+
+margin-bottom:22px;
+
+}
+
+.inputBox input{
+
+width:100%;
+
+height:58px;
+
+padding:0 50px;
+
+border:none;
+
+outline:none;
+
+border-radius:16px;
+
+font-size:15px;
+
+color:#fff;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+transition:.35s;
+
+}
+
+.inputBox input::placeholder{
+
+color:#d0d0ff;
+
+}
+
+.inputBox input:focus{
+
+border-color:#7d5cff;
+
+box-shadow:
+0 0 25px rgba(125,92,255,.45);
+
+background:rgba(255,255,255,.12);
+
+}
+
+/*==========================
+ INPUT ICONS
+===========================*/
+
+.inputBox i:first-child{
+
+position:absolute;
+
+left:18px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+color:#ddd;
+
+font-size:20px;
+
+}
+
+.eye{
+
+position:absolute;
+
+right:18px;
+
+top:50%;
+
+transform:translateY(-50%);
+
+font-size:20px;
+
+cursor:pointer;
+
+color:#ddd;
+
+transition:.3s;
+
+}
+
+.eye:hover{
+
+color:#73e6ff;
+
+}/*==========================
+ REMEMBER & FORGOT
+===========================*/
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:15px 0 28px;
+}
+
+.row label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#d8d8ff;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.row input{
+    accent-color:#7d5cff;
+}
+
+.row a{
+    text-decoration:none;
+    color:#73e6ff;
+    font-size:14px;
+    transition:.3s;
+}
+
+.row a:hover{
+    color:#fff;
+}
+
+/*==========================
+ LOGIN BUTTON
+===========================*/
+
+.loginBtn{
+
+width:100%;
+height:58px;
+
+border:none;
+outline:none;
+
+cursor:pointer;
+
+border-radius:16px;
+
+font-size:16px;
+font-weight:600;
+
+color:#fff;
+
+background:linear-gradient(
+135deg,
+#6d5cff,
+#8c52ff,
+#00d4ff
+);
+
+background-size:250%;
+
+transition:.4s;
+
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.loginBtn:hover{
+
+background-position:right;
+
+transform:translateY(-4px);
+
+box-shadow:
+0 15px 35px rgba(109,92,255,.45);
+
+}
+
+.loginBtn:active{
+
+transform:scale(.97);
+
+}
+
+.loginBtn::before{
+
+content:"";
+
+position:absolute;
+
+width:120px;
+height:220%;
+
+background:rgba(255,255,255,.25);
+
+transform:rotate(30deg);
+
+left:-150px;
+
+transition:.8s;
+
+}
+
+.loginBtn:hover::before{
+
+left:130%;
+
+}
+
+/*==========================
+ DIVIDER
+===========================*/
+
+.divider{
+
+display:flex;
+
+align-items:center;
+
+margin:35px 0;
+
+}
+
+.divider::before,
+.divider::after{
+
+content:"";
+
+flex:1;
+
+height:1px;
+
+background:rgba(255,255,255,.12);
+
+}
+
+.divider span{
+
+margin:0 15px;
+
+color:#d7d7ff;
+
+font-size:14px;
+
+}
+
+/*==========================
+ SOCIAL BUTTONS
+===========================*/
+
+.social{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+}
+
+.social button{
+
+width:58px;
+
+height:58px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:16px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+font-size:22px;
+
+color:#fff;
+
+transition:.35s;
+
+}
+
+.social button:hover{
+
+transform:translateY(-8px) scale(1.08);
+
+background:#7d5cff;
+
+box-shadow:
+0 12px 30px rgba(125,92,255,.45);
+
+}
+
+.social button i{
+
+transition:.4s;
+
+}
+
+.social button:hover i{
+
+transform:rotate(15deg) scale(1.2);
+
+}
+
+/*==========================
+ SIGN UP
+===========================*/
+
+.signup{
+
+margin-top:35px;
+
+text-align:center;
+
+font-size:15px;
+
+color:#d8d8ff;
+
+}
+
+.signup a{
+
+text-decoration:none;
+
+font-weight:600;
+
+color:#73e6ff;
+
+transition:.3s;
+
+}
+
+.signup a:hover{
+
+color:#fff;
+
+text-shadow:0 0 10px #73e6ff;
+
+}
+/*==========================
+ PREMIUM NEON GLOW EFFECTS
+===========================*/
+
+/* Card Glow */
+
+.login{
+    box-shadow:
+        0 0 15px rgba(109,92,255,.25),
+        0 0 35px rgba(109,92,255,.18),
+        0 25px 60px rgba(0,0,0,.45);
+}
+
+/*==========================
+ HOVER BORDER GLOW
+===========================*/
+
+.login::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:28px;
+
+border:1px solid rgba(255,255,255,.08);
+
+pointer-events:none;
+
+transition:.4s;
+
+}
+
+.login:hover{
+
+box-shadow:
+0 0 25px rgba(109,92,255,.45),
+0 0 50px rgba(0,212,255,.18),
+0 25px 60px rgba(0,0,0,.45);
+
+transform:translateY(-6px);
+
+}
+
+/*==========================
+ INPUT GLOW
+===========================*/
+
+.inputBox:hover input{
+
+border-color:#73e6ff;
+
+box-shadow:
+0 0 20px rgba(0,212,255,.25);
+
+}
+
+/*==========================
+ BUTTON GLOW
+===========================*/
+
+.loginBtn{
+
+box-shadow:
+0 10px 30px rgba(109,92,255,.35);
+
+}
+
+.loginBtn:hover{
+
+box-shadow:
+0 15px 45px rgba(109,92,255,.55),
+0 0 20px rgba(0,212,255,.35);
+
+}
+
+/*==========================
+ SOCIAL ICON GLOW
+===========================*/
+
+.social button{
+
+box-shadow:
+0 0 10px rgba(255,255,255,.05);
+
+}
+
+.social button:hover{
+
+box-shadow:
+0 0 18px rgba(109,92,255,.45),
+0 0 35px rgba(0,212,255,.20);
+
+}
+
+/*==========================
+ FLOATING LIGHTS
+===========================*/
+
+.glow{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(80px);
+
+opacity:.45;
+
+pointer-events:none;
+
+}
+
+.glow1{
+
+width:250px;
+
+height:250px;
+
+background:#8c52ff;
+
+top:-80px;
+
+left:-80px;
+
+animation:moveGlow1 9s infinite alternate;
+
+}
+
+.glow2{
+
+width:300px;
+
+height:300px;
+
+background:#00d4ff;
+
+bottom:-100px;
+
+right:-100px;
+
+animation:moveGlow2 10s infinite alternate;
+
+}
+
+@keyframes moveGlow1{
+
+0%{
+transform:translate(0,0);
+}
+
+100%{
+transform:translate(40px,50px);
+}
+
+}
+
+@keyframes moveGlow2{
+
+0%{
+transform:translate(0,0);
+}
+
+100%{
+transform:translate(-50px,-30px);
+}
+
+}
+
+/*==========================
+ GLASS REFLECTION
+===========================*/
+
+.container::after{
+
+content:"";
+
+position:absolute;
+
+top:-40%;
+
+left:-20%;
+
+width:250px;
+
+height:180%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.08),
+transparent
+);
+
+transform:rotate(20deg);
+
+animation:reflection 9s linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes reflection{
+
+0%{
+
+left:-40%;
+
+}
+
+100%{
+
+left:130%;
+
+}
+}
+/*==========================
+ TITLE ANIMATION
+===========================*/
+
+.login h2{
+
+animation:fadeDown .8s ease;
+
+}
+
+.login p{
+
+animation:fadeDown 1s ease;
+
+}
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/*========================================
+ FLOATING PARTICLES
+========================================*/
+
+.particle{
+    position:fixed;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:
+        0 0 10px #00d4ff,
+        0 0 20px #7d5cff;
+    pointer-events:none;
+    animation:particleFloat linear infinite;
+    z-index:-1;
+}
+
+@keyframes particleFloat{
+
+0%{
+transform:translateY(110vh) scale(0);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+80%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh) scale(1.5);
+opacity:0;
+}
+
+}
+
+/*========================================
+ CURSOR GLOW
+========================================*/
+
+#cursorGlow{
+
+position:fixed;
+
+width:220px;
+height:220px;
+
+border-radius:50%;
+
+background:
+radial-gradient(circle,
+rgba(0,212,255,.28),
+transparent 70%);
+
+pointer-events:none;
+
+transform:translate(-50%,-50%);
+
+z-index:9999;
+
+transition:
+left .08s linear,
+top .08s linear;
+
+mix-blend-mode:screen;
+
+}
+
+/*========================================
+ INPUT ANIMATION
+========================================*/
+
+.inputBox{
+
+animation:fadeUp .7s ease both;
+
+}
+
+.inputBox:nth-child(1){
+
+animation-delay:.15s;
+
+}
+
+.inputBox:nth-child(2){
+
+animation-delay:.3s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/*========================================
+ SOCIAL BUTTON PULSE
+========================================*/
+
+.social button:hover{
+
+animation:pulse .6s;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+100%{
+
+transform:scale(1.05);
+
+}
+
+}
+
+/*========================================
+ LOGIN BUTTON RIPPLE
+========================================*/
+
+.loginBtn::after{
+
+content:"";
+
+position:absolute;
+
+width:20px;
+height:20px;
+
+background:rgba(255,255,255,.35);
+
+border-radius:50%;
+
+transform:scale(0);
+
+opacity:0;
+
+}
+
+.loginBtn:active::after{
+
+animation:ripple .6s ease;
+
+}
+
+@keyframes ripple{
+
+0%{
+
+transform:scale(0);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(15);
+
+opacity:0;
+
+}
+
+}
+
+/*========================================
+ SCROLLBAR
+========================================*/
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#120826;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#7d5cff;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#00d4ff;
+
+}
+
+/*========================================
+ BACKGROUND NOISE
+========================================*/
+
+body::selection{
+
+background:#7d5cff;
+
+color:#fff;
+
+}
+
+/*========================================
+ SOFT SHADOW
+========================================*/
+
+.container{
+
+box-shadow:
+0 35px 100px rgba(0,0,0,.55);
+
+}
+
+/*========================================
+ SMOOTH TRANSITIONS
+========================================*/
+
+button,
+input,
+a,
+.login,
+.container{
+
+transition:.35s ease;
+
+}
+/*========================================
+ RESPONSIVE DESIGN
+========================================*/
+
+@media (max-width:1100px){
+
+.container{
+
+width:95%;
+
+height:auto;
+
+flex-direction:column;
+
+}
+
+.left,
+.right{
+
+width:100%;
+
+}
+
+.left{
+
+padding:50px 35px;
+
+text-align:center;
+
+}
+
+.right{
+
+padding:40px 25px 50px;
+
+}
+
+.content{
+
+max-width:100%;
+
+}
+
+.content h1{
+
+font-size:46px;
+
+}
+
+.content img{
+
+max-width:320px;
+
+margin:30px auto;
+
+}
+
+.login{
+
+max-width:520px;
+
+margin:auto;
+
+}
+
+.top{
+
+top:20px;
+
+right:20px;
+
+}
+
+}
+
+
+/*========================================
+ TABLET
+========================================*/
+
+@media (max-width:768px){
+
+body{
+
+padding:20px;
+
+}
+
+.container{
+
+border-radius:24px;
+
+}
+
+.left{
+
+padding:40px 25px;
+
+}
+
+.right{
+
+padding:30px 20px 40px;
+
+}
+
+.content h1{
+
+font-size:38px;
+
+}
+
+.content p{
+
+font-size:15px;
+
+}
+
+.content img{
+
+max-width:260px;
+
+}
+
+.login{
+
+padding:35px 28px;
+
+border-radius:24px;
+
+}
+
+.login h2{
+
+font-size:30px;
+
+}
+
+.login p{
+
+font-size:14px;
+
+}
+
+.inputBox input{
+
+height:54px;
+
+font-size:14px;
+
+}
+
+.loginBtn{
+
+height:54px;
+
+font-size:15px;
+
+}
+
+.social button{
+
+width:52px;
+
+height:52px;
+
+font-size:20px;
+
+}
+
+}
+
+
+/*========================================
+ MOBILE
+========================================*/
+
+@media (max-width:480px){
+
+body{
+
+padding:15px;
+
+overflow:auto;
+
+}
+
+.container{
+
+border-radius:20px;
+
+}
+
+.left{
+
+padding:30px 20px;
+
+}
+
+.right{
+
+padding:20px 15px 30px;
+
+}
+
+.content h1{
+
+font-size:30px;
+
+line-height:1.2;
+
+}
+
+.content p{
+
+font-size:14px;
+
+margin-bottom:25px;
+
+}
+
+.content img{
+
+max-width:220px;
+
+}
+
+.secure{
+
+justify-content:center;
+
+font-size:13px;
+
+}
+
+.login{
+
+padding:25px 20px;
+
+}
+
+.login h2{
+
+font-size:26px;
+
+}
+
+.login p{
+
+font-size:13px;
+
+margin-bottom:25px;
+
+}
+
+.inputBox{
+
+margin-bottom:18px;
+
+}
+
+.inputBox input{
+
+height:50px;
+
+padding:0 45px;
+
+font-size:13px;
+
+}
+
+.inputBox i{
+
+font-size:18px;
+
+}
+
+.row{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:12px;
+
+}
+
+.loginBtn{
+
+height:50px;
+
+font-size:14px;
+
+}
+
+.divider{
+
+margin:25px 0;
+
+}
+
+.social{
+
+gap:12px;
+
+}
+
+.social button{
+
+width:48px;
+
+height:48px;
+
+font-size:18px;
+
+}
+
+.signup{
+
+font-size:13px;
+
+margin-top:25px;
+
+}
+
+.top{
+
+top:15px;
+
+right:15px;
+
+}
+
+#theme{
+
+width:42px;
+
+height:42px;
+
+font-size:18px;
+
+}
+
+}
+
+
+/*========================================
+ LARGE DESKTOP
+========================================*/
+
+@media (min-width:1400px){
+
+.container{
+
+width:1300px;
+
+}
+
+.content h1{
+
+font-size:64px;
+
+}
+
+.login{
+
+max-width:500px;
+
+}
+
+}
+
+
+/*========================================
+ FINAL SMOOTH ANIMATION
+========================================*/
+
+.container{
+
+animation:pageEntry 1s ease;
+
+}
+
+@keyframes pageEntry{
+
+0%{
+
+opacity:0;
+
+transform:translateY(60px) scale(.95);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+
+/*========================================
+ FOCUS ACCESSIBILITY
+========================================*/
+
+input:focus,
+button:focus,
+a:focus{
+
+outline:none;
+
+box-shadow:0 0 0 3px rgba(0,212,255,.35);
+
+}

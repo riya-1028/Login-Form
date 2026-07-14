@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Login UI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+</div>
+
+
+<div class="container">
+
+<div class="left">
+
+<div class="content">
+
+<h1>
+Welcome <span>Back!</span>
+</h1>
+
+<p>
+Log in to your account and continue your journey.
+</p>
+
+<img src="images/character.png" alt="character">
+
+<div class="secure">
+
+<i class="ri-shield-check-line"></i>
+
+Your data is 100% secure
+
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="top">
+
+<button id="theme">
+
+<i class="ri-moon-line"></i>
+
+</button>
+
+</div>
+
+<div class="login">
+
+<h2>Login</h2>
+
+<p>
+Enter your credentials to access your account
+</p>
+
+<form>
+
+<div class="inputBox">
+
+<i class="ri-user-line"></i>
+
+<input
+type="email"
+placeholder="Username or Email"
+required>
+
+</div>
+
+
+<div class="inputBox">
+
+<i class="ri-lock-line"></i>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+<i
+class="ri-eye-line eye"
+id="togglePassword">
+</i>
+
+</div>
+
+<div class="row">
+
+<label>
+
+<input type="checkbox">
+
+Remember me
+
+</label>
+
+<a href="#">
+
+Forgot Password?
+
+</a>
+
+</div>
+
+<button class="loginBtn">
+
+Login
+
+<i class="ri-arrow-right-line"></i>
+
+</button>
+
+</form>
+
+<div class="divider">
+
+<span>
+
+OR
+
+</span>
+
+</div>
+
+<div class="social">
+
+<button>
+
+<i class="ri-google-fill"></i>
+
+</button>
+
+<button>
+
+<i class="ri-github-fill"></i>
+
+</button>
+
+<button>
+
+<i class="ri-facebook-fill"></i>
+
+</button>
+
+</div>
+
+<p class="signup">
+
+Don't have an account?
+
+<a href="#">
+
+Sign Up
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div id="cursorGlow"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
